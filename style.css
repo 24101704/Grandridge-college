@@ -1,0 +1,187 @@
+
+/* 1. Common Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* 2. Header */
+header {
+    background-color: #123456;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    font-size: 35px;
+    margin-bottom: 5px;
+}
+
+/* 3. Navigation */
+nav {
+    background-color: #0077b6;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 15px;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+/* 4. Home Section */
+.hero {
+    background: linear-gradient(135deg, #dbeafe, #90cdf4);
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h2 {
+    font-size: 36px;
+    color: #123456;
+}
+
+.hero p {
+    font-size: 18px;
+    margin: 15px 0 25px;
+}
+
+/* 5. Button */
+button {
+    background-color: #0077b6;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #023e8a;
+}
+
+/* 6. Common Sections */
+section {
+    padding: 60px 30px;
+    text-align: center;
+}
+
+section h2 {
+    color: #123456;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+/* 7. Courses */
+.cards {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: white;
+    width: 250px;
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card h3 {
+    color: #0077b6;
+    margin-bottom: 15px;
+}
+
+/* 8. Facilities */
+#facilities ul {
+    list-style: none;
+    max-width: 400px;
+    margin: auto;
+}
+
+#facilities li {
+    background-color: white;
+    margin: 10px 0;
+    padding: 12px;
+    border-radius: 5px;
+}
+
+/* 9. Contact */
+#contact {
+    background-color: #e3f2fd;
+}
+
+#contact p {
+    margin: 8px 0;
+}
+
+/* 10. Footer */
+footer {
+    background-color: #123456;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* 11. Mobile Responsive */
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 65px 15px;
+    }
+
+    .hero h2 {
+        font-size: 27px;
+    }
+
+    section {
+        padding: 40px 15px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
+
